@@ -115,15 +115,14 @@ Proyecto:
 
 ### Objetivo
 
-Automatizar los escenarios principales identificados durante el análisis funcional, priorizando los flujos críticos y de mayor impacto: login exitoso, login fallido y validación de campos obligatorios.
+Automatizar el flujo de inicio de sesión de SauceDemo, cubriendo el alcance funcional definido en la prueba: login exitoso, login fallido y validación de campos obligatorios.
 
 ### Incluye
 
 * Pruebas automatizadas con SerenityBDD.
 * Assertions para validar resultados esperados.
-* Validación de flujos principales.
+* Escenarios en Gherkin (BDD).
 * Smoke tests.
-* Estructura orientada al mantenimiento y reutilización.
 
 ---
 
@@ -224,59 +223,7 @@ Modulo de Automatizacion/makers-smoke-test/Evidencia/index.html
 
 Estas evidencias permiten relacionar los resultados obtenidos con los casos de prueba documentados.
 
----
 
-# 🐞 Reporte de defectos
-
-Los defectos encontrados durante la ejecución de las pruebas funcionales se encuentran documentados en:
-
-```text
-Modulo Funcional/Reporte de bugs.md
-```
-
-Cada defecto contiene información relevante para facilitar su análisis y reproducción.
-
----
-
-# 🎯 Estrategia de pruebas
-
-La estrategia utilizada contempla diferentes niveles de validación:
-
-```text
-                    Prueba Técnica QA
-                           │
-             ┌─────────────┼─────────────┐
-             │             │             │
-          API Testing   Funcional    Automatización
-             │             │             │
-        Postman        Casos de       Smoke Tests
-                       prueba         Assertions
-             │             │             │
-             └─────────────┼─────────────┘
-                           │
-                    Evidencias / Bugs
-```
-
-Se priorizaron los escenarios de mayor impacto para validar tanto el comportamiento funcional como la integración mediante APIs y la estabilidad de los flujos principales.
-
----
-
-# 📋 Criterios considerados
-
-Durante la ejecución se consideraron, entre otros, los siguientes aspectos:
-
-* Comportamiento esperado.
-* Flujos principales.
-* Casos positivos y negativos.
-* Validaciones de campos.
-* Datos obligatorios.
-* Datos inválidos.
-* Casos límite.
-* Respuestas HTTP.
-* Integridad de la información.
-* Mensajes de error.
-
----
 
 # 👩‍💻 Autora
 
