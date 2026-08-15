@@ -1,0 +1,819 @@
+{
+  "info": {
+    "_postman_id": "42f3c615-68dc-4514-a85b-54b738f6ccf0",
+    "name": "Modulo API - reqres.in",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "35353076"
+  },
+  "item": [
+    {
+      "name": "01 - POST Crear usuario",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Test User Aide\", \"job\": \"Automation Engineer\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i\" -d \"{\\\"name\\\": \\\"Test User\\\", \\\"job\\\": \\\"Automation Engineer\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "02 - GET Usuario recién creado",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users/810",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "810"
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users/423\" -H \"x-api-key: free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i\""
+      },
+      "response": []
+    },
+    {
+      "name": "03 - GET Usuario existente",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users/2",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users/423\" -H \"x-api-key: free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i\""
+      },
+      "response": []
+    },
+    {
+      "name": "04 - GET Usuario inexistente",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users/45555",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "45555"
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users/423\" -H \"x-api-key: free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i\""
+      },
+      "response": []
+    },
+    {
+      "name": "05 - POST Crear usuario sin campos obligatorios",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i\" -d \"{\\\"name\\\": \\\"Test User\\\", \\\"job\\\": \\\"Automation Engineer\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "06 - POST Claves sin comillas (JSON inválido)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{name: \"Test User\", job: \"Automation Engineer\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{name: \\\"Test User\\\", job: \\\"Automation Engineer\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "07 - POST Comillas simples con valores vacíos",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{'name': '', 'job': ''}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{'name': '', 'job': ''}\""
+      },
+      "response": []
+    },
+    {
+      "name": "08 - POST con valores numéricos en campos de texto",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": 12345, \"job\": 67890}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": 12345, \\\"job\\\": 67890}\""
+      },
+      "response": []
+    },
+    {
+      "name": "09 - GET sin API key",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://reqres.in/api/users/2",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users/2\""
+      },
+      "response": []
+    },
+    {
+      "name": "10 - GET con API key inválida",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "clave-invalida-12345"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users/2",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users/2\" -H \"x-api-key: clave-invalida-12345\""
+      },
+      "response": []
+    },
+    {
+      "name": "11 - POST con campos adicionales no documentados",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Test User\", \"job\": \"Automation Engineer\", \"age\": 30, \"country\": \"Colombia\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": \\\"Test User\\\", \\\"job\\\": \\\"Automation Engineer\\\", \\\"age\\\": 30, \\\"country\\\": \\\"Colombia\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "12 - POST con texto muy largo",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\", \"job\": \"QA\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": \\\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\\\", \\\"job\\\": \\\"QA\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "13 - POST con emojis y caracteres especiales",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Test 🚀 Ñoño & <script>\", \"job\": \"QA Engineer 😀\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": \\\"Test 🚀 Ñoño & <script>\\\", \\\"job\\\": \\\"QA Engineer 😀\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "14 - GET lista de usuarios página 1",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users?page=1",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            }
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users?page=1\" -H \"x-api-key: TU_API_KEY\""
+      },
+      "response": []
+    },
+    {
+      "name": "15 - PUT actualizar usuario existente (ID 2)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Test User Aide\", \"job\": \"QA\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users/2",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        },
+        "description": "Generated from cURL: curl -X PUT \"https://reqres.in/api/users/2\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": \\\"Test User Updated\\\", \\\"job\\\": \\\"Senior QA Engineer\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "16 - DELETE usuario existente (ID 5)",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users/5",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "5"
+          ]
+        },
+        "description": "Generated from cURL: curl -X DELETE \"https://reqres.in/api/users/2\" -H \"x-api-key: TU_API_KEY\" -w \"\\nHTTP_STATUS:%{http_code}\\n\""
+      },
+      "response": []
+    },
+    {
+      "name": "17 - GET con ID no numérico",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users/abc",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "abc"
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users/abc\" -H \"x-api-key: TU_API_KEY\""
+      },
+      "response": []
+    },
+    {
+      "name": "18 - GET con ID negativo o cero",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "url": {
+          "raw": "https://reqres.in/api/users/-1",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "-1"
+          ]
+        },
+        "description": "Generated from cURL: curl -w \"\\nHTTP_STATUS:%{http_code}\\n\" \"https://reqres.in/api/users/-1\" -H \"x-api-key: TU_API_KEY\""
+      },
+      "response": []
+    },
+    {
+      "name": "19 - POST sin header Content-Type",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "type": "text",
+              "key": "{\"name\": \"Test User\", \"job\": \"Automation Engineer\"}",
+              "value": ""
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": \\\"Test User\\\", \\\"job\\\": \\\"Automation Engineer\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "20 - PATCH actualizar campo parcial (job)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "TU_API_KEY"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"job\": \"Senior QA Engineer\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users/2",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        },
+        "description": "Generated from cURL: curl -X PATCH \"https://reqres.in/api/users/2\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"job\\\": \\\"Senior QA Engineer\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "21 - POST con intento de SQL injection en name",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "TU_API_KEY"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Robert'); DROP TABLE users;--\", \"job\": \"QA Engineer\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": \\\"Robert'); DROP TABLE users;--\\\", \\\"job\\\": \\\"QA Engineer\\\"}\""
+      },
+      "response": []
+    },
+    {
+      "name": "22 - Contract: validar schema de la respuesta del POST",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Contract: la respuesta tiene los campos esperados con el tipo correcto\", function () {\r",
+              "    const jsonData = pm.response.json();\r",
+              "\r",
+              "    pm.expect(jsonData).to.have.property(\"id\");\r",
+              "    pm.expect(jsonData.id).to.be.a(\"string\");\r",
+              "\r",
+              "    pm.expect(jsonData).to.have.property(\"createdAt\");\r",
+              "    pm.expect(jsonData.createdAt).to.be.a(\"string\");\r",
+              "\r",
+              "    pm.expect(jsonData).to.have.property(\"name\");\r",
+              "    pm.expect(jsonData.name).to.be.a(\"string\");\r",
+              "\r",
+              "    pm.expect(jsonData).to.have.property(\"job\");\r",
+              "    pm.expect(jsonData.job).to.be.a(\"string\");\r",
+              "});\r",
+              "\r",
+              "pm.test(\"Contract: el Content-Type de la respuesta es application/json\", function () {\r",
+              "    pm.response.to.have.header(\"Content-Type\");\r",
+              "    pm.expect(pm.response.headers.get(\"Content-Type\")).to.include(\"application/json\");\r",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-api-key",
+            "value": "free_user_3HvIq4BDvyAwEw8NFwJwXfdTE2i"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Test User\", \"job\": \"Automation Engineer\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://reqres.in/api/users",
+          "protocol": "https",
+          "host": [
+            "reqres",
+            "in"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST \"https://reqres.in/api/users\" -H \"Content-Type: application/json\" -H \"x-api-key: TU_API_KEY\" -d \"{\\\"name\\\": \\\"Test User\\\", \\\"job\\\": \\\"Automation Engineer\\\"}\""
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          "pm.test(\"Documentar status code recibido\", function () {\r",
+          "    console.log(\"Request:\", pm.info.requestName);\r",
+          "    console.log(\"Status code:\", pm.response.code);\r",
+          "    console.log(\"Tiempo de respuesta:\", pm.response.responseTime + \"ms\");\r",
+          "});"
+        ]
+      }
+    }
+  ]
+}

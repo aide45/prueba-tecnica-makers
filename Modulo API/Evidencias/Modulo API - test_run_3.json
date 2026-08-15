@@ -1,0 +1,716 @@
+{
+	"id": "f3288d86-3246-483d-b45e-7d41b2400d58",
+	"name": "Modulo API - reqres.in",
+	"timestamp": "2026-08-15T00:16:05.584Z",
+	"collection_id": "35353076-42f3c615-68dc-4514-a85b-54b738f6ccf0",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 24,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-08-15T00:15:57.939Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "fae287c9-23a1-4776-aa61-a6ffe88d1e95",
+			"name": "01 - POST Crear usuario",
+			"url": "https://reqres.in/api/users",
+			"time": 168,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				168
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "919eb2dc-2c1e-4e41-9c2b-bd7e786fedab",
+			"name": "02 - GET Usuario recién creado",
+			"url": "https://reqres.in/api/users/810",
+			"time": 189,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				189
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "96c36d32-c29f-4e11-ae53-2df67e7f7660",
+			"name": "03 - GET Usuario existente",
+			"url": "https://reqres.in/api/users/2",
+			"time": 107,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				107
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "0df5d3a9-efc5-4737-802d-56c116ed57bf",
+			"name": "04 - GET Usuario inexistente",
+			"url": "https://reqres.in/api/users/45555",
+			"time": 207,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				207
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "592c5a62-17c5-424d-bf3d-adc469744ed1",
+			"name": "05 - POST Crear usuario sin campos obligatorios",
+			"url": "https://reqres.in/api/users",
+			"time": 204,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				204
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "477d89ad-68fb-4c82-be5e-ba966fbc8faa",
+			"name": "06 - POST Claves sin comillas (JSON inválido)",
+			"url": "https://reqres.in/api/users",
+			"time": 274,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				274
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "2ffa3df8-cb28-4f6b-8483-40a55cd0d3e4",
+			"name": "07 - POST Comillas simples con valores vacíos",
+			"url": "https://reqres.in/api/users",
+			"time": 375,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				375
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "7b1f9c01-b978-4ce5-98ef-0c28fcc0905d",
+			"name": "08 - POST con valores numéricos en campos de texto",
+			"url": "https://reqres.in/api/users",
+			"time": 297,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				297
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "5ee3f89c-65af-462b-be4f-d0c9403501d1",
+			"name": "09 - GET sin API key",
+			"url": "https://reqres.in/api/users/2",
+			"time": 167,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				167
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "c4e865c3-4b37-4ba9-b00b-4d45283ccc93",
+			"name": "10 - GET con API key inválida",
+			"url": "https://reqres.in/api/users/2",
+			"time": 71,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				71
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "a5b4af45-7588-4487-a9d0-8dc7f58574d2",
+			"name": "11 - POST con campos adicionales no documentados",
+			"url": "https://reqres.in/api/users",
+			"time": 163,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				163
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "3d252ea2-a70e-4f74-890d-d4c001047451",
+			"name": "12 - POST con texto muy largo",
+			"url": "https://reqres.in/api/users",
+			"time": 174,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				174
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "e5deb0af-72f8-486a-9bcc-9d5abf78b8cf",
+			"name": "13 - POST con emojis y caracteres especiales",
+			"url": "https://reqres.in/api/users",
+			"time": 163,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				163
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "82ba6d8d-5e2e-4261-8bb4-8240d8947de2",
+			"name": "14 - GET lista de usuarios página 1",
+			"url": "https://reqres.in/api/users?page=1",
+			"time": 249,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				249
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "68661155-16c6-4c1a-a78f-15faab1f6552",
+			"name": "15 - PUT actualizar usuario existente (ID 2)",
+			"url": "https://reqres.in/api/users/2",
+			"time": 184,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				184
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "aa351be0-4486-40e0-9ecb-97425957e850",
+			"name": "16 - DELETE usuario existente (ID 5)",
+			"url": "https://reqres.in/api/users/5",
+			"time": 182,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				182
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "4cfaf4a7-bd16-4b75-8817-fd3d9a2c5546",
+			"name": "17 - GET con ID no numérico",
+			"url": "https://reqres.in/api/users/abc",
+			"time": 208,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				208
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "ea021db9-102d-425d-a6a5-1132b727e820",
+			"name": "18 - GET con ID negativo o cero",
+			"url": "https://reqres.in/api/users/-1",
+			"time": 383,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				383
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "2205c0d4-6334-48c4-8713-4fe2bc27343f",
+			"name": "19 - POST sin header Content-Type",
+			"url": "https://reqres.in/api/users",
+			"time": 186,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				186
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "b7131e7b-dcb6-4c47-9c42-58be214a1716",
+			"name": "20 - PATCH actualizar campo parcial (job)",
+			"url": "https://reqres.in/api/users/2",
+			"time": 210,
+			"responseCode": {
+				"code": 403,
+				"name": "Forbidden"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				210
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "0da768ea-37a0-4c63-b44a-0bfd54f5adf4",
+			"name": "21 - POST con intento de SQL injection en name",
+			"url": "https://reqres.in/api/users",
+			"time": 88,
+			"responseCode": {
+				"code": 403,
+				"name": "Forbidden"
+			},
+			"tests": {
+				"Documentar status code recibido": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				88
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true
+				}
+			]
+		},
+		{
+			"id": "fe230c11-5f2c-4fa5-a6ad-c375845c1c5c",
+			"name": "22 - Contract: validar schema de la respuesta del POST",
+			"url": "https://reqres.in/api/users",
+			"time": 163,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Documentar status code recibido": true,
+				"Contract: la respuesta tiene los campos esperados con el tipo correcto": true,
+				"Contract: el Content-Type de la respuesta es application/json": true
+			},
+			"testPassFailCounts": {
+				"Documentar status code recibido": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Contract: la respuesta tiene los campos esperados con el tipo correcto": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Contract: el Content-Type de la respuesta es application/json": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				163
+			],
+			"allTests": [
+				{
+					"Documentar status code recibido": true,
+					"Contract: la respuesta tiene los campos esperados con el tipo correcto": true,
+					"Contract: el Content-Type de la respuesta es application/json": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 4412,
+	"collection": {
+		"requests": [
+			{
+				"id": "fae287c9-23a1-4776-aa61-a6ffe88d1e95",
+				"method": "POST"
+			},
+			{
+				"id": "919eb2dc-2c1e-4e41-9c2b-bd7e786fedab",
+				"method": "GET"
+			},
+			{
+				"id": "96c36d32-c29f-4e11-ae53-2df67e7f7660",
+				"method": "GET"
+			},
+			{
+				"id": "0df5d3a9-efc5-4737-802d-56c116ed57bf",
+				"method": "GET"
+			},
+			{
+				"id": "592c5a62-17c5-424d-bf3d-adc469744ed1",
+				"method": "POST"
+			},
+			{
+				"id": "477d89ad-68fb-4c82-be5e-ba966fbc8faa",
+				"method": "POST"
+			},
+			{
+				"id": "2ffa3df8-cb28-4f6b-8483-40a55cd0d3e4",
+				"method": "POST"
+			},
+			{
+				"id": "7b1f9c01-b978-4ce5-98ef-0c28fcc0905d",
+				"method": "POST"
+			},
+			{
+				"id": "5ee3f89c-65af-462b-be4f-d0c9403501d1",
+				"method": "GET"
+			},
+			{
+				"id": "c4e865c3-4b37-4ba9-b00b-4d45283ccc93",
+				"method": "GET"
+			},
+			{
+				"id": "a5b4af45-7588-4487-a9d0-8dc7f58574d2",
+				"method": "POST"
+			},
+			{
+				"id": "3d252ea2-a70e-4f74-890d-d4c001047451",
+				"method": "POST"
+			},
+			{
+				"id": "e5deb0af-72f8-486a-9bcc-9d5abf78b8cf",
+				"method": "POST"
+			},
+			{
+				"id": "82ba6d8d-5e2e-4261-8bb4-8240d8947de2",
+				"method": "GET"
+			},
+			{
+				"id": "68661155-16c6-4c1a-a78f-15faab1f6552",
+				"method": "PUT"
+			},
+			{
+				"id": "aa351be0-4486-40e0-9ecb-97425957e850",
+				"method": "DELETE"
+			},
+			{
+				"id": "4cfaf4a7-bd16-4b75-8817-fd3d9a2c5546",
+				"method": "GET"
+			},
+			{
+				"id": "ea021db9-102d-425d-a6a5-1132b727e820",
+				"method": "GET"
+			},
+			{
+				"id": "2205c0d4-6334-48c4-8713-4fe2bc27343f",
+				"method": "POST"
+			},
+			{
+				"id": "b7131e7b-dcb6-4c47-9c42-58be214a1716",
+				"method": "PATCH"
+			},
+			{
+				"id": "0da768ea-37a0-4c63-b44a-0bfd54f5adf4",
+				"method": "POST"
+			},
+			{
+				"id": "fe230c11-5f2c-4fa5-a6ad-c375845c1c5c",
+				"method": "POST"
+			}
+		]
+	}
+}

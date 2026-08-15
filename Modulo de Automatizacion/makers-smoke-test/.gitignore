@@ -1,0 +1,18 @@
+# Carpeta generada por Maven al compilar/ejecutar (clases, jar, reportes temporales)
+# No se sube: se regenera solo con correr "mvn clean test"
+target/
+
+# Archivos de configuración de IDEs (si usas IntelliJ, Eclipse o VS Code)
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs sueltos que no quieras versionar
+*.log

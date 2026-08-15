@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Inicio de sesión en SauceDemo" skipped="0" tests="3" time="12.78" timestamp="2026-08-14 02:09:53"><testcase name="Login exitoso con credenciales válidas"/><testcase name="Login fallido con contraseña incorrecta"/><testcase name="Validación de campos obligatorios vacíos"/></testsuite>
