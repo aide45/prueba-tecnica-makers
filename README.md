@@ -141,6 +141,31 @@ Automatizar los escenarios principales identificados durante el análisis funcio
 
 ---
 
+# 🏗️ Estructura de automatización
+
+El proyecto de automatización utiliza SerenityBDD sobre Java y Maven.
+
+La estructura principal es:
+
+```text
+makers-smoke-test/
+├── src/test/
+│   ├── java/com/makerspay/
+│   │   ├── pages/            (interacciones con la aplicación)
+│   │   ├── stepdefinitions/  (lógica de las pruebas)
+│   │   └── runners/          (ejecución de la suite)
+│   └── resources/
+│       ├── features/         (escenarios en Gherkin)
+│       └── serenity.conf
+├── Evidencia/
+├── pom.xml
+└── resultado.txt
+```
+
+La automatización mantiene una separación entre la lógica de las pruebas (step definitions), las interacciones con la aplicación (page objects) y los escenarios (features en Gherkin).
+
+---
+
 # ▶️ Ejecución
 
 ## API Testing
@@ -241,6 +266,8 @@ Se priorizaron los escenarios de mayor impacto para validar tanto el comportamie
 Durante la ejecución se consideraron, entre otros, los siguientes aspectos:
 
 * Comportamiento esperado.
+* Flujos principales.
+* Casos positivos y negativos.
 * Validaciones de campos.
 * Datos obligatorios.
 * Datos inválidos.
@@ -248,8 +275,6 @@ Durante la ejecución se consideraron, entre otros, los siguientes aspectos:
 * Respuestas HTTP.
 * Integridad de la información.
 * Mensajes de error.
-* Flujos principales.
-* Regresión de funcionalidades críticas.
 
 ---
 
